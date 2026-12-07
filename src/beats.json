@@ -1,0 +1,406 @@
+[
+  {
+    "start": 0,
+    "end": 3,
+    "text": "Great design isn’t just about how something looks.",
+    "lines": [
+      "Great design",
+      "isn’t just looks."
+    ],
+    "kind": "type",
+    "dark": false,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 3,
+    "end": 8,
+    "text": "It’s about how it communicates, connects, and creates an impact.",
+    "lines": [
+      "Communicate.",
+      "Connect.",
+      "Create impact."
+    ],
+    "kind": "orb",
+    "dark": true,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 8,
+    "end": 13,
+    "text": "Hi, I’m Harits Arsya, a creative professional working at the intersection of design,",
+    "lines": [
+      "Harits Arsya",
+      "Creative professional"
+    ],
+    "kind": "network",
+    "dark": false,
+    "items": [
+      "Design",
+      "Marketing",
+      "Digital"
+    ],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 13,
+    "end": 15,
+    "text": "marketing, and digital experiences.",
+    "lines": [
+      "Digital",
+      "experiences."
+    ],
+    "kind": "hero",
+    "dark": true,
+    "items": [
+      "Digital experiences"
+    ],
+    "icons": [
+      "digital"
+    ],
+    "icon": "digital"
+  },
+  {
+    "start": 15,
+    "end": 19,
+    "text": "My expertise spans social media management, graphic design,",
+    "lines": [
+      "Creative",
+      "expertise."
+    ],
+    "kind": "cards",
+    "dark": false,
+    "items": [
+      "Social media",
+      "Graphic design"
+    ],
+    "icons": [
+      "social",
+      "design"
+    ],
+    "icon": "social"
+  },
+  {
+    "start": 19,
+    "end": 23,
+    "text": "branding, website development, and creative content production.",
+    "lines": [
+      "Build.",
+      "Create."
+    ],
+    "kind": "cards",
+    "dark": true,
+    "items": [
+      "Branding",
+      "Web development",
+      "Content production"
+    ],
+    "icons": [
+      "brand",
+      "web",
+      "content"
+    ],
+    "icon": "brand"
+  },
+  {
+    "start": 23,
+    "end": 26,
+    "text": "For me, creativity is more than just making things look good.",
+    "lines": [
+      "More than",
+      "looking good."
+    ],
+    "kind": "type",
+    "dark": false,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 26,
+    "end": 29,
+    "text": "It’s about turning ideas into something meaningful.",
+    "lines": [
+      "Ideas into",
+      "meaning."
+    ],
+    "kind": "ribbon",
+    "dark": true,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 29,
+    "end": 35,
+    "text": "From developing creative strategies, planning campaigns, and managing end-to-end social media,",
+    "lines": [
+      "Strategy to",
+      "execution."
+    ],
+    "kind": "network",
+    "dark": false,
+    "items": [
+      "Strategy",
+      "Campaigns",
+      "Social media"
+    ],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 35,
+    "end": 38,
+    "text": "to creating visual content that connects with the right audience.",
+    "lines": [
+      "Connect with",
+      "the audience."
+    ],
+    "kind": "hero",
+    "dark": true,
+    "items": [
+      "Visual content"
+    ],
+    "icons": [
+      "people"
+    ],
+    "icon": "people"
+  },
+  {
+    "start": 38,
+    "end": 43,
+    "text": "I’ve also experienced leading a creative team, bringing together different ideas,",
+    "lines": [
+      "Creative",
+      "leadership."
+    ],
+    "kind": "network",
+    "dark": true,
+    "items": [
+      "Ideas",
+      "People",
+      "Direction"
+    ],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 43,
+    "end": 48,
+    "text": "managing workflows, and making sure every creative execution serves a clear purpose.",
+    "lines": [
+      "A clear",
+      "purpose."
+    ],
+    "kind": "ribbon",
+    "dark": false,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 48,
+    "end": 52,
+    "text": "Beyond social media, I work on building brand identities,",
+    "lines": [
+      "Brand",
+      "identity."
+    ],
+    "kind": "hero",
+    "dark": true,
+    "items": [
+      "Identity"
+    ],
+    "icons": [
+      "brand"
+    ],
+    "icon": "brand"
+  },
+  {
+    "start": 52,
+    "end": 55,
+    "text": "designing and developing websites, creating marketing materials,",
+    "lines": [
+      "Design &",
+      "development."
+    ],
+    "kind": "cards",
+    "dark": false,
+    "items": [
+      "Websites",
+      "Marketing materials"
+    ],
+    "icons": [
+      "web",
+      "marketing"
+    ],
+    "icon": "web"
+  },
+  {
+    "start": 55,
+    "end": 59,
+    "text": "and producing content across both digital and physical platforms.",
+    "lines": [
+      "Across",
+      "platforms."
+    ],
+    "kind": "cards",
+    "dark": true,
+    "items": [
+      "Digital",
+      "Physical"
+    ],
+    "icons": [
+      "digital",
+      "design"
+    ],
+    "icon": "digital"
+  },
+  {
+    "start": 59,
+    "end": 63,
+    "text": "Each project brings a different challenge, a different perspective,",
+    "lines": [
+      "Different",
+      "perspectives."
+    ],
+    "kind": "orb",
+    "dark": false,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 63,
+    "end": 66,
+    "text": "and a new opportunity to create something better.",
+    "lines": [
+      "Create",
+      "something better."
+    ],
+    "kind": "ribbon",
+    "dark": true,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 66,
+    "end": 71,
+    "text": "Because I believe great creative work happens when strategy meets execution.",
+    "lines": [
+      "Strategy meets",
+      "execution."
+    ],
+    "kind": "network",
+    "dark": false,
+    "items": [
+      "Strategy",
+      "Creativity",
+      "Execution"
+    ],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 71,
+    "end": 76,
+    "text": "When design isn’t just visually appealing, but also functional, relevant, and effective.",
+    "lines": [
+      "Design that",
+      "works."
+    ],
+    "kind": "cards",
+    "dark": true,
+    "items": [
+      "Functional",
+      "Relevant",
+      "Effective"
+    ],
+    "icons": [
+      "web",
+      "people",
+      "strategy"
+    ],
+    "icon": "web"
+  },
+  {
+    "start": 76,
+    "end": 80,
+    "text": "And when every creative decision has a reason behind it.",
+    "lines": [
+      "Every decision",
+      "has a reason."
+    ],
+    "kind": "type",
+    "dark": false,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 80,
+    "end": 86,
+    "text": "To me, creativity is a continuous process of exploring, learning, and improving.",
+    "lines": [
+      "Explore.",
+      "Learn.",
+      "Improve."
+    ],
+    "kind": "orb",
+    "dark": true,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 86,
+    "end": 88,
+    "text": "This is more than just a collection of my work.",
+    "lines": [
+      "More than",
+      "a portfolio."
+    ],
+    "kind": "type",
+    "dark": false,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 88,
+    "end": 94,
+    "text": "It’s a reflection of my skills, my experiences, and the way I approach every creative challenge.",
+    "lines": [
+      "Skills. Experience.",
+      "Perspective."
+    ],
+    "kind": "network",
+    "dark": true,
+    "items": [
+      "Skills",
+      "Experience",
+      "Challenges"
+    ],
+    "icons": [],
+    "icon": "design"
+  },
+  {
+    "start": 94,
+    "end": 97.880813,
+    "text": "I’m Harits Arsya, and this is my creative journey.",
+    "lines": [
+      "Harits Arsya",
+      "My creative journey."
+    ],
+    "kind": "type",
+    "dark": true,
+    "items": [],
+    "icons": [],
+    "icon": "design"
+  }
+]
