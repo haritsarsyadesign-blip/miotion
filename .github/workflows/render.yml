@@ -1,0 +1,51 @@
+
+name: Render Remotion Video
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+
+    steps:
+      - name: Checkout project
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check project files
+        run: |
+          test -f package.json
+          test -f src/index.jsx
+          test -f src/beats.json
+          test -s public/voice.mp3
+
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+
+      - name: Install browser
+        run: npx remotion browser ensure
+
+      - name: Render video
+        run: |
+          mkdir -p out
+          npm run render
+
+      - name: Upload MP4
+        uses: actions/upload-artifact@v4
+        with:
+          name: creative-journey-video
+          path: out/creative-journey.mp4
+          if-no-files-found: error
